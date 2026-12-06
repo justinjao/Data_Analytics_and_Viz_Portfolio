@@ -6,4 +6,4 @@ I cited and linked the tools I used for every visualization I included (apart fr
 
 I don't claim to be very good at it (I'm still learning a lot!), but I hope that this demonstrates my passion for data analytics, and visualization!
 
-If you have any questions about any of the work I've done, feel free to reach out to me at jao.c.justin@gmail.com.
+If you have any questions about any of the work I've done, feel free to reach out to me at justinjjao@gmail.com.
